@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/">MCP Registry: com.milazima/mila-zima</a> ·
   <a href="https://glama.ai/mcp/connectors/com.milazima/mila-zima">Glama: A</a> ·
+  <a href="https://boternity.com/mcp-index/server?name=com.milazima%2Fmila-zima">MCP Index: 100/100</a> ·
   <a href="LICENSE.md">Fan licence: free with an AI label</a>
 </p>
 
