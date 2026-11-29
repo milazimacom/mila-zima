@@ -1,0 +1,8 @@
+2000s hip-hop pop song performed live by its band in a small pub, intimate room, about forty people, 117 BPM, same tempo throughout, same melody, phrasing and arrangement as the studio record. Opens with real human whistling and finger snaps, the band joins on top. Live acoustic drum kit up front playing the record's swung breakbeat: punchy kick, cracking snare, tom fills. Bass guitar, two-note electric guitar riff, organ. Lead violin plays the record's high string lines. Lead vocal: deep husky female alto, warm, soft continental European accent, sung and spoken; she sings each line once and alone talks to the room. A male guest with a warm smooth deep voice answers her with all echoes and repeats and raps one verse mid-song, 2000s hip-hop flow. Two female backing singers on harmonies. Near the end the room sings the hook back twice in rough pub voices. Closes like the intro: whistling, violin solo, band and room at full tilt, people at the front shouting for it again, one final hit.
+
+
+EXCLUDE (stil-pub7-exclude.txt):
+humming, mmm, ooh, aah, wordless vocals, vocal ad-libs, vocalise, scat, spoken intro, drum machine, drum loop, programmed beat, synth pad, autotune, American accent, twang, drawl, stadium, arena, concert hall, large crowd, crowd roar, screaming, synth whistle, flute, theremin
+
+
+AYAR: Cover Audio Influence 70, Style Influence 80, Voice Mila; Extend 02:33.0, soz-pub-18-uzatma-E.txt

@@ -34,6 +34,10 @@ This repository is her kit. It lets you make your own pictures, clips and songs 
 | `LICENSE.md` | what you may do |
 | `server.json` | her entry in the MCP Registry |
 | `mcp/` | how to run or call her MCP server |
+| [`songs/`](songs/) | every released song: how it was made, which take was chosen and why; lyrics and the exact style text for the originals |
+| [`films/`](films/) | every shot of every film as data: prompt, model, inputs, face score, cost |
+| [`process/`](process/) | how she stays the same person: the face gate and voice gate with their thresholds and code, and how agents run the work |
+| [`examples/fan/`](examples/fan/) | fan works, with the AI label; add yours with an issue |
 
 ## Make a picture of her in one minute
 
@@ -91,9 +95,13 @@ The recordings and films are not part of the kit: share the links, do not re-rel
 
 Send your words at [milazima.com/write](https://milazima.com/write/). The ones we choose, she sings.
 
+## How it is made
+
+Not a showcase: the working record. [songs/](songs/) has each release with the rounds, the chosen take and the reason; [films/](films/) has all 180 shots of the three films with the prompt that was sent, the model, the cost and the face score measured in the cut; [process/](process/) has the face gate and the voice gate, thresholds included, and how two people and AI agents run it. Nothing there is a plan; it is what was done, with the mistakes left in.
+
 ## Show us what you made
 
-Open an issue with the label `fan work` or tag `@milazimacom` on Instagram. The best ones go on [milazima.com](https://milazima.com/).
+Open a [fan work issue](../../issues/new?template=fan-work.yml) or tag `@milazimacom` on Instagram. Works with the AI label go into [examples/fan/](examples/fan/); the best ones go on [milazima.com](https://milazima.com/).
 
 ---
 

@@ -1,0 +1,48 @@
+name: Fan work
+description: You made a picture, clip or song of Mila. Show it; it may go into examples/fan/ and on the site.
+title: "Fan work: "
+labels: ["fan work"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for making something of her. Two things are fixed: the work carries the line **AI-generated · Mila Zima fan work · milazima.com**, and it keeps the rules in [LICENSE.md](../blob/main/LICENSE.md) (no undress, no real person's face or name, no logo, not sold). Everything else is yours.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it
+      options: [Picture, Clip, Song, Something else]
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Where can we see it
+      description: A link (Instagram, YouTube, Suno, an image host). You can also drag the file into the description below.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How you made it
+      description: Tool or model, which reference pictures you attached, the prompt or style text if you want to share it. Short is fine.
+  - type: checkboxes
+    id: label
+    attributes:
+      label: The label
+      options:
+        - label: The work carries "AI-generated · Mila Zima fan work · milazima.com" where it is posted.
+          required: true
+        - label: It is free; I am not selling it or using it to sell something.
+          required: true
+  - type: dropdown
+    id: show
+    attributes:
+      label: May we show it
+      options: ["Yes, in examples/fan/ and on milazima.com, with my name or handle", "Yes, without my name", "No, this is just to show you"]
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name or handle for the credit

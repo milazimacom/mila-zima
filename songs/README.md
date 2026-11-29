@@ -1,0 +1,24 @@
+# Songs
+
+One folder per released song: what it is, how it was made, which take was chosen and why. Originals carry the lyrics as sung and, where archived, the exact style text given to the model. Covers carry the process only.
+
+| Song | Kind | Length | Release |
+|---|---|---|---|
+| [Where You Left Me](where-you-left-me/) | original | 3:07 | DistroKid single |
+| [The Best Thing Was Me](the-best-thing-was-me/) | original | 3:38 | DistroKid single |
+| [Love This Life](love-this-life/) | original | 3:32 | DistroKid single |
+| [Right Now](right-now/) | original | 4:12 | DistroKid single |
+| [Have You Forgotten Me](have-you-forgotten-me/) | cover | 3:59 | YouTube |
+| [Porcelain · Porcelain (Acoustic)](porcelain/) | cover | 3:58 · 3:52 | YouTube |
+
+In progress, not here yet: "Come On, Sugar" (original, lyric and style rounds running). A song gets a folder when the take is chosen; half-finished work stays in the Turkish record.
+
+## The pattern, every time
+
+1. Lyric first, in rounds, read by two people. A line that sounds like a poster or an advice column goes.
+2. One style text per direction; the voice is always Suno Voice "Mila". The style text says: her own voice, not American; the first sound is the first word; grit in the chorus, not everywhere.
+3. Two takes per direction. Nobody picks from a description: the takes are listened to.
+4. The chosen take is downloaded with its stems and mixed again; the master is measured (LUFS, true peak) and the numbers are written down.
+5. Everything is logged with the take id, the round, the date and the reason, in [the record](https://milazima.com/wiki3/).
+
+Make your own in her sound: [prompts.md](../prompts.md) has the song prompt; `list_songs` on the MCP server returns the style text.
