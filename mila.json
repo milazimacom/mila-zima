@@ -441,7 +441,7 @@
   "whole_site_as_text": "https://milazima.com/llms-full.txt",
   "index": "https://milazima.com/llms.txt",
   "media": "https://milazima.com/media/",
-  "repository": null
+  "repository": "https://github.com/milazimacom/mila-zima"
  },
  "write_a_song": "https://milazima.com/write/",
  "contact": "mila@milazima.com"
