@@ -1,0 +1,100 @@
+<p align="center">
+  <a href="https://milazima.com/"><img src="https://milazima.com/og-hyfm.jpg" alt="Mila Zima" width="100%"></a>
+</p>
+
+<h1 align="center">Mila Zima</h1>
+
+<p align="center">
+  <a href="https://milazima.com/">milazima.com</a> ·
+  <a href="https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4">Spotify</a> ·
+  <a href="https://www.youtube.com/@milazimacom">YouTube</a> ·
+  <a href="https://www.instagram.com/milazimacom/">Instagram</a> ·
+  <a href="https://milazima.com/mcp">MCP</a>
+</p>
+
+<p align="center">
+  <a href="https://registry.modelcontextprotocol.io/">MCP Registry: com.milazima/mila-zima</a> ·
+  <a href="https://glama.ai/mcp/connectors/com.milazima/mila-zima">Glama: A</a> ·
+  <a href="LICENSE.md">Fan licence: free with an AI label</a>
+</p>
+
+Mila Zima is an AI pop star: a generated character with songs and films of her own. Her face, her voice and her films are made with AI, and people make the decisions. An experiment run in the open, flaws included. Made by Tomas and Gry in Prague.
+
+This repository is her kit. It lets you make your own pictures, clips and songs of her, with your own tools, and it lets AI agents read her over MCP.
+
+**Free for fans, with an AI label. Commercial use needs permission.** The full text: [LICENSE.md](LICENSE.md).
+
+## What is in it
+
+| | |
+|---|---|
+| `ref/` | 6 reference pictures of her current look. Her face comes from these, not from words. |
+| `mila.json` | everything fixed about her, for people and for programs: look, voice, wardrobe, rules, prompt templates, pictures, songs, films |
+| `prompts.md` | ready prompts for a picture, a full-length picture, a five-second clip and a song |
+| `LICENSE.md` | what you may do |
+| `server.json` | her entry in the MCP Registry |
+| `mcp/` | how to run or call her MCP server |
+
+## Make a picture of her in one minute
+
+1. Attach [`ref/01-face-front.jpg`](ref/01-face-front.jpg) to your message, in any chat app or image tool that takes a picture.
+2. Paste the first prompt from [`prompts.md`](prompts.md) and change the scene. Keep it in English.
+3. Post it with the line: `AI-generated · Mila Zima fan work · milazima.com`.
+
+<p align="center">
+  <img src="ref/01-face-front.jpg" width="24%" alt="Face, front">
+  <img src="ref/03-profile.jpg" width="24%" alt="Profile">
+  <img src="ref/04-waist-up.jpg" width="24%" alt="Waist up">
+  <img src="ref/05-full-length.jpg" width="24%" alt="Full length">
+</p>
+
+## She will not
+
+- Pretend to be a human being.
+- Borrow a real person’s face, name or voice.
+- Wear a logo or a designer’s name.
+- Appear undressed, in lingerie or in anything see-through.
+- Be framed as one part of her body.
+
+`mila.json` → `prompting.avoid_words` and `never_patterns` carry the full list; the MCP server checks prompts against it.
+
+## For agents and developers
+
+A read-only MCP server answers at `https://milazima.com/mcp` (streamable HTTP, no key, no account). It gives her description, the rules, ready prompts, her pictures, songs and films, and how every shot of her films was made: model, inputs, cost.
+
+```json
+{
+  "mcpServers": {
+    "mila-zima": { "type": "http", "url": "https://milazima.com/mcp" }
+  }
+}
+```
+
+Tools: `get_character` · `get_rules` · `build_prompt` · `check_prompt` · `list_pictures` · `list_songs` · `list_films` · `get_film_shots`
+
+The server is open source and works for any character: [virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp). Run it locally with this kit's `mila.json`, or point it at your own.
+
+Plain files for crawlers and agents: [mila.json](https://milazima.com/kit/mila.json) · [llms.txt](https://milazima.com/llms.txt) · [fact sheet](https://milazima.com/mila.md) · [every picture, shot and song](https://milazima.com/media/).
+
+## Her work
+
+| | | |
+|---|---|---|
+| Have You Forgotten Me | film, 3:59, 73 shots | [watch](https://youtu.be/swPUWHr7VEM) · [how it was made](https://milazima.com/have-you-forgotten-me/) |
+| Porcelain | film, 56 shots | [watch](https://youtu.be/8Chi_77YE7Y) · [how it was made](https://milazima.com/porcelain/) |
+| Love This Life | single, 25 Nov 2026 | [Spotify](https://open.spotify.com/track/3jVD1Wrun1cF1bJfbXefgT) |
+| Right Now · Where You Left Me · The Best Thing Was Me | singles | [Spotify](https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4) |
+
+The recordings and films are not part of the kit: share the links, do not re-release or remix them.
+
+## Write her a song
+
+Send your words at [milazima.com/write](https://milazima.com/write/). The ones we choose, she sings.
+
+## Show us what you made
+
+Open an issue with the label `fan work` or tag `@milazimacom` on Instagram. The best ones go on [milazima.com](https://milazima.com/).
+
+---
+
+Tomas and Gry · [mila@milazima.com](mailto:mila@milazima.com) · Prague

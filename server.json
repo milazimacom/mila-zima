@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.milazima/mila-zima",
+  "title": "Mila Zima",
+  "description": "Mila Zima: her look, the rules, ready prompts, pictures, songs and films.",
+  "version": "1.1.1",
+  "websiteUrl": "https://milazima.com/kit/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://milazima.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/milazimacom/mila-zima",
+    "source": "github"
+  }
+}

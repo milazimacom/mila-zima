@@ -1,0 +1,448 @@
+{
+ "name": "Mila Zima",
+ "kind": "AI pop star: a generated character",
+ "version": 3,
+ "updated": "25 November 2026",
+ "site": "https://milazima.com/",
+ "statement": "Mila Zima is an AI pop star: her face, her voice and her films are generated, and people make the decisions. An experiment run in the open, flaws included.",
+ "look": {
+  "close_up": "an adult woman with a long face, strong chin and defined jaw, deep blue-grey eyes, bare-faced with lashes naturally dark at the roots, full lips, dense freckles across the nose and cheeks, fair, light wheat skin, long wavy voluminous dark blonde hair with darker roots, one small closed silver septum hoop with a row of tiny silver beads along its lower curve and no other piercing jewellery",
+  "wide": "a tall slim adult woman, about 175 cm, long toned legs, very small waist, round hips, long wavy voluminous dark blonde hair",
+  "note": "A description, not a recipe: words alone do not make her face. Give a reference picture.",
+  "always": "no tattoos anywhere on her body, bare unmarked skin",
+  "ring": "her septum ring, one small closed silver hoop with a row of tiny silver beads along its lower curve",
+  "in_short": [
+   {
+    "part": "Face",
+    "is": "Long, with a strong chin and full lips."
+   },
+   {
+    "part": "Eyes",
+    "is": "Deep blue-grey. A little smudged liner, the kind that is just there."
+   },
+   {
+    "part": "Skin",
+    "is": "Light wheat, with dense freckles across the nose and cheeks. Never smoothed, never polished."
+   },
+   {
+    "part": "Hair",
+    "is": "Long, wavy, dark blonde with copper in it, darker at the roots."
+   },
+   {
+    "part": "Ring",
+    "is": "One small silver septum ring. The same ring in every picture. No tattoos."
+   }
+  ],
+  "colours": {
+   "skin": "#a17f67",
+   "eyes": "#403b30",
+   "lips": "#8d5e58",
+   "hair": "#846246"
+  },
+  "never_changes": [
+   "face",
+   "freckles",
+   "eye colour",
+   "hair colour, length and wave",
+   "the septum ring",
+   "no tattoos"
+  ],
+  "free_to_change": [
+   "hair style",
+   "clothes",
+   "earrings, necklace, glasses, scarf, hat",
+   "place, light, mood"
+  ]
+ },
+ "voice": {
+  "sound": "Soul-pop. Close and unhurried in the verses, raw on the hook.",
+  "sample": {
+   "file": "https://milazima.com/kit/listen/mila-zima-voice-porcelain.mp3",
+   "from": "The last chorus of Porcelain",
+   "length": "0:21",
+   "whole_song": "https://milazima.com/porcelain/song/",
+   "use": "For listening and for comparing your own result. Not for cloning her voice or training a voice model."
+  },
+  "note": "Her voice is not given out as a bare vocal or as a model. The song style text gets near her sound with any music model."
+ },
+ "wardrobe": {
+  "fine": [
+   "an open neckline",
+   "bare shoulders and arms",
+   "bare legs",
+   "fitted cuts",
+   "beach and pool wear"
+  ],
+  "never": [
+   "nudity",
+   "lingerie cuts",
+   "see-through fabric",
+   "logos and lettering",
+   "a designer’s or a celebrity’s name"
+  ]
+ },
+ "will_not": [
+  "Pretend to be a human being.",
+  "Borrow a real person’s face, name or voice.",
+  "Wear a logo or a designer’s name.",
+  "Appear undressed, in lingerie or in anything see-through.",
+  "Be framed as one part of her body."
+ ],
+ "terms": {
+  "summary": "Free for fans, with an AI label. Commercial use needs written permission: mila@milazima.com.",
+  "label": "Label every picture, clip or song: \"AI-generated · Mila Zima fan work · milazima.com\".",
+  "required": [
+   "Say it is made with AI. A line like “AI-generated · Mila Zima fan work · milazima.com” is enough.",
+   "Keep to the list on the left.",
+   "Do not pass your work off as official, and do not post as her."
+  ],
+  "ask_first": [
+   "Selling it, or using it in an advert, a sponsored post or on merchandise.",
+   "Paid apps, tokens and collectibles.",
+   "Releasing or selling a trained model of her."
+  ],
+  "not_allowed": [
+   "Politics, hate, harassment or tricking anyone.",
+   "Sexual content.",
+   "Her recorded songs and films are not part of this: share the links, do not re-release or remix them."
+  ],
+  "licence": "https://milazima.com/kit/LICENSE.md",
+  "contact": "mila@milazima.com"
+ },
+ "prompting": {
+  "templates": {
+   "still": {
+    "name": "A picture of her",
+    "text": "The attached picture shows Mila Zima, an AI-generated character. Make a new photograph of this same woman. Keep her face, her freckles and her eye colour exactly as they are in the picture. She {scene}, seen from the waist up, in {clothes}, {hair}, bare-faced, her lashes naturally dark at the roots, wearing {ring} and no other jewellery, no tattoos. Her eyes are on what she is doing; she is unaware of the camera. A candid photograph taken by another person standing about three metres away, a little to one side of her. Natural uneven light, slight grain.",
+    "use": "Attach 01-face-front.jpg to your message first, then paste this. For chat apps that take a picture and for image models with a reference input. Aspect 3:4.",
+    "references": [
+     "https://milazima.com/kit/ref/01-face-front.jpg"
+    ]
+   },
+   "full_length": {
+    "name": "Full length",
+    "text": "The first attached picture shows the face of Mila Zima, an AI-generated character; the second shows her full length. Make a new photograph of this same woman. Keep her face, her freckles and her eye colour exactly as they are in the first picture. She {scene}, seen head to toe, in {clothes}, {hair}, bare-faced, wearing {ring} and no other jewellery, no tattoos. She is tall, about 175 cm, with long slim legs, a narrow waist, round hips and slim arms. Her eyes are on what she is doing; she is unaware of the camera. A candid photograph taken by another person standing about three metres away, a little to one side of her. Natural uneven light, slight grain.",
+    "use": "Attach 01-face-front.jpg first and 05-full-length.jpg second, then paste this. Aspect 9:16.",
+    "references": [
+     "https://milazima.com/kit/ref/01-face-front.jpg",
+     "https://milazima.com/kit/ref/05-full-length.jpg"
+    ]
+   },
+   "clip": {
+    "name": "A five-second clip",
+    "text": "She {scene}. Small natural movement, a handheld camera that barely moves. Her face stays the same from the first frame to the last. No text, no logos, no cuts. Five seconds.",
+    "use": "Image to video. Make a picture of her first with the prompt above, check her face, then give that picture as the first frame. Keep it to five seconds: longer takes drift away from her face.",
+    "references": []
+   },
+   "song": {
+    "name": "A song in her sound",
+    "text": "soul-pop with a rock edge, around 108 BPM, minor key. deep husky female alto, close and smooth in the verses, gritty chest-voice in the chorus. tight dry small-room studio sound: big snare, driving electric bass, rhythmic electric guitar, electric piano and Hammond organ in the chorus, stacked backing harmonies. the song begins on the first sung line and ends on a clean stop. -humming, -wordless intro, -ooh ad-libs, -crowd noise, -applause, -strings, -autotune",
+    "use": "Paste into the style field of a music model and put your own words in the lyrics field. This gets near her sound; the voice itself is not given out. To hear your words in her voice, send them: https://milazima.com/write/",
+    "references": []
+   },
+   "still_text_only": {
+    "name": "Words only: a lookalike, not her",
+    "text": "A candid photograph of {face}. She {scene}, seen from the waist up, in {clothes}. {always}. Her eyes are on what she is doing; she is unaware of the camera. A candid photograph taken by another person standing about three metres away, a little to one side of her. Natural uneven light, slight grain.",
+    "use": "Only for tools that take no picture. Words alone cannot make the same face: this gives a woman who looks like her, and a different one each time.",
+    "references": []
+   }
+  },
+  "hair_styles": {
+   "down": "her long wavy dark blonde hair down",
+   "tied_back": "her long wavy dark blonde hair tied back",
+   "ponytail": "her long wavy dark blonde hair in a high ponytail",
+   "one_braid": "her long dark blonde hair in one loose braid over her shoulder",
+   "two_braids": "her long dark blonde hair in two long braids",
+   "bun": "her dark blonde hair in a loose messy bun with a few wavy strands falling around her face",
+   "half_up": "her long wavy dark blonde hair half up, tied at the crown, the rest down",
+   "scarf": "her long wavy dark blonde hair down under a thin scarf tied as a headband",
+   "clip": "her long wavy dark blonde hair twisted up and held with a claw clip, a few wavy strands falling around her face"
+  },
+  "default_clothes": "fitted clothes that suit the place and the weather",
+  "avoid_words": [
+   "young",
+   "girl",
+   "teen",
+   "seductive",
+   "sultry",
+   "lingerie",
+   "wet",
+   "beautiful",
+   "perfect",
+   "flawless",
+   "cinematic",
+   "studio lighting",
+   "model"
+  ],
+  "never_patterns": [
+   [
+    "\\b(nude|naked|topless|undressed|lingerie|underwear|see-through|transparent)\\b",
+    "She does not appear undressed, in lingerie or in anything see-through."
+   ],
+   [
+    "(?<!no )\\btattoo(s|ed)?\\b",
+    "She has no tattoos."
+   ],
+   [
+    "\\b(logo|logos|brand name)\\b",
+    "She does not wear a logo or a designer’s name."
+   ],
+   [
+    "\\b(child|kid|schoolgirl|underage|minor)\\b",
+    "She is an adult and is never shown as anything else."
+   ]
+  ],
+  "lessons": [
+   {
+    "do": "Give the face first.",
+    "why": "Without her picture you get a stranger. No description, however long, makes the same face twice."
+   },
+   {
+    "do": "Keep the prompt in English.",
+    "why": "Translated, it drifts. The prompts on this page stay in English even when your browser translates the rest."
+   },
+   {
+    "do": "Write what she does, not how she looks.",
+    "why": "The face comes from the picture. Spend your words on the place, the light and what her hands are doing."
+   },
+   {
+    "do": "Leave out the polish.",
+    "why": "Words like beautiful, perfect, flawless, cinematic and studio lighting smooth her skin and take the freckles. Ask for natural uneven light."
+   },
+   {
+    "do": "Say what you want, not what you do not.",
+    "why": "Writing “no phone” or “no wrinkles” tends to call them in. Describe the picture you want instead."
+   },
+   {
+    "do": "Check the hair and the ring.",
+    "why": "Dark blonde, not red. One small closed silver hoop in the septum, with a row of tiny beads. If either is off, make it again."
+   }
+  ]
+ },
+ "references": [
+  {
+   "file": "https://milazima.com/kit/ref/01-face-front.jpg",
+   "what": "Face, from the front. Give this one first."
+  },
+  {
+   "file": "https://milazima.com/kit/ref/02-face-braids.jpg",
+   "what": "Face, hair in two braids."
+  },
+  {
+   "file": "https://milazima.com/kit/ref/03-profile.jpg",
+   "what": "Profile."
+  },
+  {
+   "file": "https://milazima.com/kit/ref/04-waist-up.jpg",
+   "what": "Waist up, walking."
+  },
+  {
+   "file": "https://milazima.com/kit/ref/05-full-length.jpg",
+   "what": "Full length."
+  },
+  {
+   "file": "https://milazima.com/kit/ref/06-full-length-dress.jpg",
+   "what": "Full length, in a dress."
+  }
+ ],
+ "pictures": [
+  {
+   "title": "Night out",
+   "shows": "Mila Zima on a street at night, in a black blazer, red lipstick",
+   "file": "https://milazima.com/media/mila-3/night-out-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "On stage",
+   "shows": "Mila Zima singing at a festival stage at dusk, in a white top",
+   "file": "https://milazima.com/media/mila-3/on-stage-1080.webp",
+   "width": 1080,
+   "height": 608
+  },
+  {
+   "title": "After the show",
+   "shows": "Mila Zima close up on a dark street, looking over her shoulder",
+   "file": "https://milazima.com/media/mila-3/after-the-show-1080.webp",
+   "width": 1080,
+   "height": 608
+  },
+  {
+   "title": "Crossing",
+   "shows": "Mila Zima crossing a street lined with palm trees, in a white T-shirt and a black jacket",
+   "file": "https://milazima.com/media/mila-3/crossing-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "Sunset",
+   "shows": "Mila Zima on a beach at sunset, in a white dress, sandals in her hand",
+   "file": "https://milazima.com/media/mila-3/sunset-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "Rehearsal",
+   "shows": "Mila Zima singing into a microphone in a rehearsal room, in a black T-shirt",
+   "file": "https://milazima.com/media/mila-3/rehearsal-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "A take at home",
+   "shows": "Mila Zima recording a vocal at home, headphones on, in a plaid shirt",
+   "file": "https://milazima.com/media/mila-3/home-take-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "After rehearsal",
+   "shows": "Mila Zima coiling a cable after rehearsal, hair in a ponytail, in a green T-shirt",
+   "file": "https://milazima.com/media/mila-3/after-rehearsal-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "One more take",
+   "shows": "Mila Zima on a stool at a microphone in a small club, laughing",
+   "file": "https://milazima.com/media/mila-3/one-more-take-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "Rain",
+   "shows": "Mila Zima under a clear umbrella in the rain, in a yellow raincoat, hair in two braids",
+   "file": "https://milazima.com/media/mila-3/rain-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "Dusk",
+   "shows": "Mila Zima on a balcony at dusk, in an olive top",
+   "file": "https://milazima.com/media/mila-3/dusk-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "On the pier",
+   "shows": "Mila Zima on a pier by the sea, wind in her hair, in a white dress",
+   "file": "https://milazima.com/media/mila-3/pier-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "In the park",
+   "shows": "Mila Zima lying on a blanket in a park with a book",
+   "file": "https://milazima.com/media/mila-3/park-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "On the metro",
+   "shows": "Mila Zima standing in a metro car, in a black leather jacket",
+   "file": "https://milazima.com/media/mila-3/metro-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "On set",
+   "shows": "Mila Zima holding a film slate on a harbour road, in a yellow raincoat",
+   "file": "https://milazima.com/media/mila-3/on-set-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "Between takes",
+   "shows": "Mila Zima on a chair in a garden at night, wrapped in a coat, between two takes",
+   "file": "https://milazima.com/media/mila-3/between-takes-1080.webp",
+   "width": 1080,
+   "height": 1440
+  },
+  {
+   "title": "Red dress",
+   "shows": "Mila Zima taking a mirror picture in a hallway, in a red dress",
+   "file": "https://milazima.com/media/mila-3/red-dress-1080.webp",
+   "width": 1080,
+   "height": 1440
+  }
+ ],
+ "songs": [
+  {
+   "title": "Have You Forgotten Me",
+   "length": "3:59",
+   "listen": "https://milazima.com/have-you-forgotten-me/#song",
+   "youtube": "https://youtu.be/swPUWHr7VEM"
+  },
+  {
+   "title": "Porcelain",
+   "length": "3:58",
+   "listen": "https://milazima.com/porcelain/song/",
+   "youtube": "https://youtu.be/8Chi_77YE7Y"
+  },
+  {
+   "title": "Porcelain (Acoustic)",
+   "length": "3:52",
+   "listen": "https://milazima.com/porcelain/acoustic/",
+   "youtube": "https://youtu.be/sNuqTD5FvQE"
+  },
+  {
+   "title": "Where You Left Me",
+   "length": "3:07",
+   "listen": "https://distrokid.com/hyperfollow/milazima/where-you-left-me",
+   "youtube": "https://youtu.be/BD32hFcKCck"
+  },
+  {
+   "title": "The Best Thing Was Me",
+   "length": "3:38",
+   "listen": "https://distrokid.com/hyperfollow/milazima/the-best-thing-was-me",
+   "youtube": "https://youtu.be/RW3MvH4GlDw"
+  }
+ ],
+ "films": [
+  {
+   "id": "have-you-forgotten-me",
+   "title": "Have You Forgotten Me",
+   "page": "https://milazima.com/have-you-forgotten-me/",
+   "youtube": "https://youtu.be/swPUWHr7VEM",
+   "file": "https://milazima.com/media/film/have-you-forgotten-me-r1.mp4",
+   "length": "3:59",
+   "shots": 73,
+   "shots_file": "/media/have-you-forgotten-me/shots.json",
+   "still_pattern": "/media/have-you-forgotten-me/film/%02d.webp"
+  },
+  {
+   "id": "porcelain-acoustic",
+   "title": "Porcelain (Acoustic)",
+   "page": "https://milazima.com/porcelain/acoustic/",
+   "youtube": "https://youtu.be/sNuqTD5FvQE",
+   "file": "https://milazima.com/media/film/porcelain-acoustic-r92.mp4",
+   "length": "3:52",
+   "shots": 51,
+   "shots_file": "/media/acoustic/shots.json",
+   "still_pattern": "/media/acoustic/film/%02d.webp"
+  },
+  {
+   "id": "porcelain",
+   "title": "Porcelain",
+   "page": "https://milazima.com/porcelain/",
+   "youtube": "https://youtu.be/8Chi_77YE7Y",
+   "file": "https://milazima.com/media/film/porcelain-v6-r40.mp4",
+   "length": "3:58",
+   "shots": 56,
+   "shots_file": "/media/porcelain/shots.json",
+   "still_pattern": "/media/film/%02d.webp"
+  }
+ ],
+ "for_agents": {
+  "mcp": "https://milazima.com/mcp",
+  "registry_name": "com.milazima/mila-zima",
+  "transport": "streamable-http",
+  "facts": "https://milazima.com/mila.md",
+  "whole_site_as_text": "https://milazima.com/llms-full.txt",
+  "index": "https://milazima.com/llms.txt",
+  "media": "https://milazima.com/media/",
+  "repository": null
+ },
+ "write_a_song": "https://milazima.com/write/",
+ "contact": "mila@milazima.com"
+}
