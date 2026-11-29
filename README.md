@@ -18,7 +18,7 @@
   <a href="LICENSE.md">Fan licence: free with an AI label</a>
 </p>
 
-Mila Zima is an AI pop star: a generated character with songs and films of her own. Her face, her voice and her films are made with AI, and people make the decisions. An experiment run in the open, flaws included. Made by Tomas and Gry in Prague.
+Mila Zima is an AI pop star: a generated character with songs and films of her own. Her face, her voice and her films are made with AI, and people make the decisions. An experiment run in the open, flaws included. Made by Tomas and Gry.
 
 This repository is her kit. It lets you make your own pictures, clips and songs of her, with your own tools, and it lets AI agents read her over MCP.
 
@@ -97,4 +97,4 @@ Open an issue with the label `fan work` or tag `@milazimacom` on Instagram. The 
 
 ---
 
-Tomas and Gry · [mila@milazima.com](mailto:mila@milazima.com) · Prague
+Tomas and Gry · [mila@milazima.com](mailto:mila@milazima.com)
