@@ -19,6 +19,10 @@
   <a href="LICENSE.md">Fan licence: free with an AI label</a>
 </p>
 
+<p align="center">
+  <a href="https://mcpservers.org/servers/milazimacom/mila-zima"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a>
+</p>
+
 Mila Zima is an AI pop star: a generated character with songs and films of her own. Her face, her voice and her films are made with AI, and people make the decisions. An experiment run in the open, flaws included. Made by Tomas and Gry.
 
 This repository is her kit. It lets you make your own pictures, clips and songs of her, with your own tools, and it lets AI agents read her over MCP.
