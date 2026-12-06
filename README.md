@@ -79,7 +79,9 @@ A read-only MCP server answers at `https://milazima.com/mcp` (streamable HTTP, n
 }
 ```
 
-Tools: `get_character` · `get_rules` · `build_prompt` · `check_prompt` · `list_pictures` · `list_songs` · `list_films` · `get_film_shots`
+Tools: `get_character` · `get_rules` · `build_prompt` · `check_prompt` · `list_pictures` · `list_songs` · `list_films` · `get_film_shots` · `check_picture`
+
+`check_picture` measures a picture you send against her reference face and keeps nothing. Send a head-and-shoulders crop; it answers pass, unsure or fail with a score. How it works and what it cannot tell: [the public check](https://milazima.com/dna/#check).
 
 The server is open source and works for any character: [virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp). Run it locally with this kit's `mila.json`, or point it at your own.
 
