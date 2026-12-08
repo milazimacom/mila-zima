@@ -22,4 +22,4 @@ Listen: [Porcelain, film](https://youtu.be/8Chi_77YE7Y) · [Porcelain (Acoustic)
 |---|---|
 | lyrics | not here: a cover; see the release for the credit |
 
-Full record, in Turkish, with every round and every number: [milazima.com/porcelain/](https://milazima.com/porcelain/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.
+Full record, with every round and every number: [milazima.com/porcelain/](https://milazima.com/porcelain/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.

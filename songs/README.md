@@ -10,8 +10,11 @@ One folder per released song: what it is, how it was made, which take was chosen
 | [Right Now](right-now/) | original | 4:12 | DistroKid single |
 | [Have You Forgotten Me](have-you-forgotten-me/) | cover | 3:59 | YouTube |
 | [Porcelain · Porcelain (Acoustic)](porcelain/) | cover | 3:58 · 3:52 | YouTube |
+| [The Strong One](the-strong-one/) | original | | delivered, store page not up on 7 Dec 2026 |
+| [This Year's Mine](this-years-mine/) | original | | YouTube |
+| [Cry for the Both of Us](cry-for-the-both-of-us/) | original | | uploaded, not delivered |
 
-In progress, not here yet: "Come On, Sugar" (original, lyric and style rounds running). A song gets a folder when the take is chosen; half-finished work stays in the Turkish record.
+In progress, not here yet: "Come On, Sugar" (original, lyric and style rounds running). A song gets a folder when the take is chosen; half-finished work stays off this kit until a take is chosen.
 
 ## The pattern, every time
 

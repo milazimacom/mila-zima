@@ -39,7 +39,7 @@ Shot plan hung on the measured seconds of the song. Five-second takes, 720p, Wan
 
 ## 6. Agents
 
-The work is done by AI agents in an editor, with two people deciding. The agents keep a numbered rule list (800+ entries so far) where every decision, every mistake and every number is written with the date and the words the people used. A director's page of lessons from failed shots is read before every new film job. Those two documents are in Turkish and live on the site: [the record](https://milazima.com/wiki3/) and [the director's notes](https://milazima.com/yonetmen/). The MCP server exists so that other agents can read her without reading all of that.
+The work is done by AI agents in an editor, with two people deciding. The agents keep a numbered rule list (800+ entries so far) where every decision, every mistake and every number is written with the date and the words the people used. A director's page of lessons from failed shots is read before every new film job. Those two working documents live on the site: [the record](https://milazima.com/wiki3/) and [the director's notes](https://milazima.com/yonetmen/). The MCP server exists so that other agents can read her without reading all of that.
 
 ## What is deliberately not here
 

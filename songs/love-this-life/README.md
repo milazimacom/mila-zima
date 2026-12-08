@@ -30,4 +30,4 @@ Listen: [Spotify](https://open.spotify.com/track/3jVD1Wrun1cF1bJfbXefgT) · [All
 | concert-lyrics.md | the concert version, with stage cues |
 | concert-style.txt | its style text |
 
-Full record, in Turkish, with every round and every number: [milazima.com/wiki3/](https://milazima.com/wiki3/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.
+Full record, with every round and every number: [milazima.com/wiki3/](https://milazima.com/wiki3/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.

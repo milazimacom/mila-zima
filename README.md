@@ -41,6 +41,13 @@ This repository is her kit. It lets you make your own pictures, clips and songs 
 | `mcp/` | how to run or call her MCP server |
 | [`songs/`](songs/) | every released song: how it was made, which take was chosen and why; lyrics and the exact style text for the originals |
 | [`films/`](films/) | every shot of every film as data: prompt, model, inputs, face score, cost |
+| [`world/`](world/) | the house and the car, with the locked reference frames |
+| [`people/`](people/) | friends and crew: names, pasts and faces. Generated, and said so |
+| [`dna/`](dna/) | the public character sheet: face, body, measures, hips, 3D and tests |
+| [`stages/`](stages/) | how she is made, in six steps |
+| [`media/`](media/) | the picture library index. Films and recordings stay on the site |
+| [`privacy/`](privacy/) | the privacy page |
+| [`write/`](write/) | write her a song |
 | [`process/`](process/) | how she stays the same person: the face gate and voice gate with their thresholds and code, and how agents run the work |
 | [`examples/fan/`](examples/fan/) | fan works, with the AI label; add yours with an issue |
 

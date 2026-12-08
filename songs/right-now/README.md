@@ -25,4 +25,4 @@ Listen: [All platforms](https://distrokid.com/hyperfollow/milazima/right-now)
 | lyrics.md | the words as sung |
 | style text | the exact Suno style string of the chosen take was not archived; the table above says what it asked for |
 
-Full record, in Turkish, with every round and every number: [milazima.com/wiki3/](https://milazima.com/wiki3/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.
+Full record, with every round and every number: [milazima.com/wiki3/](https://milazima.com/wiki3/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.

@@ -23,4 +23,4 @@ Listen: [YouTube (film)](https://youtu.be/swPUWHr7VEM) · [Listen on the site](h
 |---|---|
 | lyrics | not here: a cover; see the release for the credit |
 
-Full record, in Turkish, with every round and every number: [milazima.com/have-you-forgotten-me/](https://milazima.com/have-you-forgotten-me/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.
+Full record, with every round and every number: [milazima.com/have-you-forgotten-me/](https://milazima.com/have-you-forgotten-me/). Rights: [LICENSE.md](../../LICENSE.md). The recordings themselves are not in the kit.
