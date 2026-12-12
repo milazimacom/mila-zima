@@ -100,8 +100,8 @@ Plain files for crawlers and agents: [mila.json](https://milazima.com/kit/mila.j
 |---|---|---|
 | Have You Forgotten Me | film, 3:59, 73 shots | [watch](https://youtu.be/swPUWHr7VEM) · [how it was made](https://milazima.com/have-you-forgotten-me/) |
 | Porcelain | film, 56 shots | [watch](https://youtu.be/8Chi_77YE7Y) · [how it was made](https://milazima.com/porcelain/) |
-| Love This Life | single, 25 Nov 2026 | [Spotify](https://open.spotify.com/track/3jVD1Wrun1cF1bJfbXefgT) |
-| Right Now · Where You Left Me · The Best Thing Was Me | singles | [Spotify](https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4) |
+| Porcelain (Acoustic) | film, 51 shots | [watch](https://youtu.be/sNuqTD5FvQE) · [how it was made](https://milazima.com/porcelain/acoustic/) |
+| Twelve songs | newest first, 12 December 2026 | [on the site](https://milazima.com/) · [codes](https://github.com/milazimacom/milazimacom#released-songs) |
 
 The recordings and films are not part of the kit: share the links, do not re-release or remix them.
 

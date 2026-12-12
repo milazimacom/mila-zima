@@ -4,15 +4,18 @@ One folder per released song: what it is, how it was made, which take was chosen
 
 | Song | Kind | Length | Release |
 |---|---|---|---|
+| [The Strong One](the-strong-one/) | original | 3:12 | DistroKid single, on Deezer |
+| [Lost on Purpose](lost-on-purpose/) | original | 3:20 | DistroKid single, on Apple Music and Deezer |
+| [This Year's Mine](this-years-mine/) | original | 3:40 | DistroKid single, on Spotify and Apple Music |
+| [Cry for the Both of Us](cry-for-the-both-of-us/) | cover | 3:51 | DistroKid single, on Apple Music and Deezer |
+| [Love This Life (Concert Version)](love-this-life/) | original | 4:47 | DistroKid single, 27 Nov 2026 |
+| [Right Now](right-now/) | original | 4:12 | DistroKid single |
+| [Love This Life](love-this-life/) | original | 3:32 | DistroKid single |
+| [Porcelain](porcelain/) | cover | 3:58 | DistroKid single and film |
+| [Porcelain (Acoustic)](porcelain/) | cover | 3:52 | YouTube film only |
+| [Have You Forgotten Me](have-you-forgotten-me/) | cover | 3:59 | DistroKid single and film |
 | [Where You Left Me](where-you-left-me/) | original | 3:07 | DistroKid single |
 | [The Best Thing Was Me](the-best-thing-was-me/) | original | 3:38 | DistroKid single |
-| [Love This Life](love-this-life/) | original | 3:32 | DistroKid single |
-| [Right Now](right-now/) | original | 4:12 | DistroKid single |
-| [Have You Forgotten Me](have-you-forgotten-me/) | cover | 3:59 | YouTube |
-| [Porcelain · Porcelain (Acoustic)](porcelain/) | cover | 3:58 · 3:52 | YouTube |
-| [The Strong One](the-strong-one/) | original | | delivered, store page not up on 7 Dec 2026 |
-| [This Year's Mine](this-years-mine/) | original | | YouTube |
-| [Cry for the Both of Us](cry-for-the-both-of-us/) | original | | uploaded, not delivered |
 
 In progress, not here yet: "Come On, Sugar" (original, lyric and style rounds running). A song gets a folder when the take is chosen; half-finished work stays off this kit until a take is chosen.
 

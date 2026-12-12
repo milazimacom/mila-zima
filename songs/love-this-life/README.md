@@ -13,7 +13,7 @@ Listen: [Spotify](https://open.spotify.com/track/3jVD1Wrun1cF1bJfbXefgT) · [All
 | Takes | started on 24 Nov as "Break Your Walls" (a song of courage); five lyric drafts were rejected as poster lines, and the song turned into "I love this life, mess and all". Nine style rounds until take `c532faf3` |
 | Chosen | `c532faf3`: "this is it, do not break it" (24 Nov, 19:19). A low male answering voice was then added with Suno Cover on that take, keeping melody and phrasing: `a1159e2e`, the release |
 | Master | wide stereo + a Dolby 5.1 version; the "done" repeats, the "So what?" echo and one effect at 0:57 move left-right, the rest stays put |
-| Concert version | a live-in-a-pub reading of the same song, 42 rounds on 25-26 Nov: band intro, real whistling and finger snaps, a guest rapper on his own verse only, crowd that does not shout her name. Chosen `74608018`; its lyrics and style text are in this folder too. It is the song of the concert film, which is in progress |
+| Concert version | a live-in-a-pub reading of the same song, 42 rounds on 25-26 Nov: band intro, real whistling and finger snaps, a guest rapper on his own verse only, crowd that does not shout her name. Chosen `74608018`; its lyrics and style text are in this folder too. The concert version was released as its own single on 27 November 2026 |
 
 ## Why this one
 

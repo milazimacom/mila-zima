@@ -1,7 +1,9 @@
 # The Strong One
 
-Original. Delivered to stores. On 7 December 2026 the stores had not listed a public page yet.
+Original. 3:12. DistroKid single, 12 December 2026. ISRC QTAJH2676197. UPC 722000437371.
 
-Listen when it is up: [Spotify](https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4)
+Listen: [YouTube](https://youtu.be/BTqt8QMYGdU) · [Deezer](https://www.deezer.com/album/1168019142)
+
+Spotify and Apple Music had not listed it on 12 December 2026.
 
 The recording is not in this kit. Rights: [LICENSE.md](../../LICENSE.md).
