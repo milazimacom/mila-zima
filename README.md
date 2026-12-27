@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/">MCP Registry: com.milazima/mila-zima</a> ·
   <a href="https://glama.ai/mcp/connectors/com.milazima/mila-zima">Glama: A</a> ·
+  <a href="https://lobehub.com/mcp/milazimacom-mila-zima">LobeHub</a> ·
   <a href="https://boternity.com/mcp-index/server?name=com.milazima%2Fmila-zima">MCP Index: 100/100</a> ·
   <a href="LICENSE.md">Fan licence: free with an AI label</a>
 </p>
@@ -113,7 +114,7 @@ python3 mcp/server.py mila.json
 
 The local server has every tool except `check_picture`, which runs only on the public one. The same file works for any character: [virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp).
 
-Plain files for crawlers and agents: [mila.json](https://milazima.com/kit/mila.json) · [llms.txt](https://milazima.com/llms.txt) · [fact sheet](https://milazima.com/mila.md) · [every picture, shot and song](https://milazima.com/media/).
+Plain files for crawlers and agents: [mila.json](https://milazima.com/kit/mila.json) · [llms.txt](https://milazima.com/llms.txt) · [fact sheet](https://milazima.com/mila.md) · [press](https://milazima.com/press/) · [every picture, shot and song](https://milazima.com/media/).
 
 ## Her work
 
@@ -122,7 +123,8 @@ Plain files for crawlers and agents: [mila.json](https://milazima.com/kit/mila.j
 | Have You Forgotten Me | film, 3:59, 73 shots | [watch](https://youtu.be/swPUWHr7VEM) · [how it was made](https://milazima.com/have-you-forgotten-me/) |
 | Porcelain | film, 56 shots | [watch](https://youtu.be/8Chi_77YE7Y) · [how it was made](https://milazima.com/porcelain/) |
 | Porcelain (Acoustic) | film, 51 shots | [watch](https://youtu.be/sNuqTD5FvQE) · [how it was made](https://milazima.com/porcelain/acoustic/) |
-| Twelve songs | newest first, 12 December 2026 | [on the site](https://milazima.com/) · [codes](https://github.com/milazimacom/milazimacom#released-songs) |
+| After You | the newest song, 15 December 2026 | [listen](https://youtu.be/BpAc9ljICKY) · [the song](songs/after-you/) |
+| Thirteen songs | newest first, 27 December 2026 | [on the site](https://milazima.com/) · [codes](https://github.com/milazimacom/milazimacom#released-songs) |
 
 The recordings and films are not part of the kit: share the links, do not re-release or remix them.
 

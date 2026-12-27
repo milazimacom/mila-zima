@@ -2,7 +2,7 @@
  "name": "Mila Zima",
  "kind": "AI pop star: a generated character",
  "version": 3,
- "updated": "12 December 2026",
+ "updated": "27 December 2026",
  "site": "https://milazima.com/",
  "statement": "Mila Zima is an AI pop star: her face, her voice and her films are generated, and people make the decisions. An experiment run in the open, flaws included.",
  "look": {
@@ -368,10 +368,20 @@
  ],
  "songs": [
   {
+   "title": "After You",
+   "length": "4:40",
+   "listen": "https://music.apple.com/us/album/after-you/6847396943?i=6847396944",
+   "youtube": "https://youtu.be/BpAc9ljICKY",
+   "spotify": "https://open.spotify.com/album/7hMvcWySy5gzbLXvQfZXN9",
+   "apple": "https://music.apple.com/us/album/after-you/6847396943?i=6847396944",
+   "deezer": "https://www.deezer.com/album/1170094012"
+  },
+  {
    "title": "The Strong One",
    "length": "3:12",
    "listen": "https://music.apple.com/us/album/the-strong-one/6846203766?i=6846203767",
    "youtube": "https://youtu.be/BTqt8QMYGdU",
+   "spotify": "https://open.spotify.com/album/0PhqPOdwxRymFSWlpIxYgw",
    "apple": "https://music.apple.com/us/album/the-strong-one/6846203766?i=6846203767",
    "deezer": "https://www.deezer.com/album/1168019142"
   },
@@ -517,5 +527,119 @@
   "repository": "https://github.com/milazimacom/mila-zima"
  },
  "write_a_song": "https://milazima.com/write/",
- "contact": "mila@milazima.com"
+ "contact": "mila@milazima.com",
+ "accounts": [
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/milazimacom/"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/@milazimacom"
+  },
+  {
+   "name": "Spotify",
+   "url": "https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4"
+  },
+  {
+   "name": "Apple Music",
+   "url": "https://music.apple.com/us/artist/mila-zima/6838108012"
+  },
+  {
+   "name": "Deezer",
+   "url": "https://www.deezer.com/artist/429578071"
+  },
+  {
+   "name": "Amazon Music",
+   "url": "https://music.amazon.com/artists/B0HSMLG8TK/mila-zima"
+  },
+  {
+   "name": "Tidal",
+   "url": "https://tidal.com/artist/mila-zima/90610287"
+  },
+  {
+   "name": "GitHub",
+   "url": "https://github.com/milazimacom"
+  },
+  {
+   "name": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q142337022"
+  },
+  {
+   "name": "MusicBrainz",
+   "url": "https://musicbrainz.org/artist/c62ca76d-3426-4a36-a44d-2d1c5e0bbc49"
+  }
+ ],
+ "press": [
+  {
+   "outlet": "Music Nonstop Today",
+   "date": "20 December 2026",
+   "url": "https://musicnonstop.today/2026/12/20/interview-who-decides-when-an-ai-pop-singer-is-good-enough-inside-mila-zima/"
+  },
+  {
+   "outlet": "Generated Films, making of",
+   "date": "18 December 2026",
+   "url": "https://www.generatedfilms.com/blog/have-you-forgotten-me-making-of"
+  },
+  {
+   "outlet": "Rock the Joint Magazine",
+   "date": "17 December 2026",
+   "url": "https://rockthejointmagazine.com/mila-zima-the-artificial-star-can-ai-create-an-artist/"
+  },
+  {
+   "outlet": "Generated Films",
+   "date": "11 December 2026",
+   "url": "https://www.generatedfilms.com/movie/have-you-forgotten-me"
+  },
+  {
+   "outlet": "Popstal",
+   "date": "10 December 2026",
+   "url": "https://www.popstal.com/2026/12/mila-zima-pone-prueba-la-identidad-de.html"
+  },
+  {
+   "outlet": "ABVx",
+   "date": "9 December 2026",
+   "url": "https://abvx.substack.com/p/can-an-artificial-person-become-a"
+  },
+  {
+   "outlet": "YZ Merkezi",
+   "date": "8 December 2026",
+   "url": "https://yz.org.tr/blog/yapay-zeka-ile-muzik-klibi-kaca-mal-olur"
+  },
+  {
+   "outlet": "INKIQ TV",
+   "date": "7 December 2026",
+   "url": "https://tv.inkiq.shop/articles/mila-zima-is-a-pop-singer-who-was-never-born-and-her-makers-publish-every-mistak.html"
+  },
+  {
+   "outlet": "Les Octaves IA, portrait",
+   "date": "7 December 2026",
+   "url": "https://www.lesoctavesia.com/articles/portrait-mila-zima"
+  },
+  {
+   "outlet": "Lunar Boom",
+   "date": "6 December 2026",
+   "url": "https://www.lunarboommusic.com/music/ai-music-artists/mila-zima"
+  },
+  {
+   "outlet": "Jack Righteous",
+   "date": "3 December 2026",
+   "url": "https://jackrighteous.com/blogs/creator-spotlight/mila-zima-building-an-artist"
+  },
+  {
+   "outlet": "KiBeat",
+   "date": "3 December 2026",
+   "url": "https://kibeat.com/mila-zima-building-a-pop-artist-with-ai"
+  },
+  {
+   "outlet": "Berkan Design",
+   "date": "13 December 2026",
+   "url": "https://www.youtube.com/watch?v=JYrKo91z8YA"
+  },
+  {
+   "outlet": "Australian AI Music Alliance",
+   "date": "13 December 2026",
+   "url": "https://www.youtube.com/embed/HzmLnLPzw0A?start=984&end=1566"
+  }
+ ]
 }
