@@ -38,7 +38,7 @@ This repository is her kit. It lets you make your own pictures, clips and songs 
 | `prompts.md` | ready prompts for a picture, a full-length picture, a five-second clip and a song |
 | `LICENSE.md` | what you may do |
 | `server.json` | her entry in the MCP Registry |
-| `mcp/` | how to run or call her MCP server |
+| `mcp/` | her MCP server, `server.py`, and how to run or call it |
 | [`songs/`](songs/) | every released song: how it was made, which take was chosen and why; lyrics and the exact style text for the originals |
 | [`films/`](films/) | every shot of every film as data: prompt, model, inputs, face score, cost |
 | [`world/`](world/) | the house and the car, with the locked reference frames |
@@ -90,7 +90,28 @@ Tools: `get_character` · `get_rules` · `build_prompt` · `check_prompt` · `li
 
 `check_picture` measures a picture you send against her reference face and keeps nothing. Send a head-and-shoulders crop; it answers pass, unsure or fail with a score. How it works and what it cannot tell: [the public check](https://milazima.com/dna/gate/#check).
 
-The server is open source and works for any character: [virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp). Run it locally with this kit's `mila.json`, or point it at your own.
+### Run the server yourself
+
+The server is in this repository: [`mcp/server.py`](mcp/server.py), one Python file, Python 3.8+, nothing to install.
+
+```bash
+git clone https://github.com/milazimacom/mila-zima
+cd mila-zima
+python3 mcp/server.py mila.json
+```
+
+```json
+{
+  "mcpServers": {
+    "mila-zima": {
+      "command": "python3",
+      "args": ["/path/to/mila-zima/mcp/server.py", "/path/to/mila-zima/mila.json"]
+    }
+  }
+}
+```
+
+The local server has every tool except `check_picture`, which runs only on the public one. The same file works for any character: [virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp).
 
 Plain files for crawlers and agents: [mila.json](https://milazima.com/kit/mila.json) · [llms.txt](https://milazima.com/llms.txt) · [fact sheet](https://milazima.com/mila.md) · [every picture, shot and song](https://milazima.com/media/).
 
